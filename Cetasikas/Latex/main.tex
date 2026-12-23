@@ -35,7 +35,7 @@
 % Running heads in ordinary letters instead of capitals, so long titles fit
 \makeatletter
 \renewcommand{\chaptermark}[1]{\markboth{\if@mainmatter\chaptername\ \thechapter. \fi #1}{}}
-\renewcommand{\sectionmark}[1]{\markright{\thesection. #1}}
+\renewcommand{\sectionmark}[1]{\markright{\if@mainmatter\thesection. \fi #1}}
 \makeatother
 \raggedbottom
 \widowpenalty=1000
@@ -132,7 +132,9 @@ Printed in the UK and USA by Lightningsource.
 \include{36_the_stages_of_insight}
 \include{37_wholesome_deeds}
 
-% Appendices and glossary
+% Appendices, glossary and books: no chapter or section numbers
+\backmatter
+\setcounter{secnumdepth}{-1}
 \include{38_appendix_to_chapter_3}
 \include{39_appendix_to_chapter_6}
 \include{40_appendix_to_chapter_9}
@@ -144,7 +146,6 @@ Printed in the UK and USA by Lightningsource.
 \include{46_appendix_to_chapter_36}
 \include{47_glossary}
 
-\backmatter
 \include{48_books}
 
 \end{document}
