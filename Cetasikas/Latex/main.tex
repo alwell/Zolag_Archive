@@ -1,0 +1,150 @@
+% Cetasikas, by Nina van Gorkom
+% Main file: compile this one with pdfLaTeX (run it twice for the contents).
+% Each chapter is in its own file, included below.
+\documentclass[10pt]{book}
+\linespread{1.05}
+\usepackage[centering,paperwidth=7in,paperheight=9.25in,textwidth=5in,textheight=7.3in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+
+% Pali letters that LaTeX does not define by itself
+\DeclareUnicodeCharacter{1E0C}{\d{D}} % D with dot below
+\DeclareUnicodeCharacter{1E0D}{\d{d}} % d with dot below
+\DeclareUnicodeCharacter{1E36}{\d{L}} % L with dot below
+\DeclareUnicodeCharacter{1E37}{\d{l}} % l with dot below
+\DeclareUnicodeCharacter{1E40}{\.{M}} % M with dot above
+\DeclareUnicodeCharacter{1E41}{\.{m}} % m with dot above
+\DeclareUnicodeCharacter{1E42}{\d{M}} % M with dot below
+\DeclareUnicodeCharacter{1E43}{\d{m}} % m with dot below
+\DeclareUnicodeCharacter{1E44}{\.{N}} % N with dot above
+\DeclareUnicodeCharacter{1E45}{\.{n}} % n with dot above
+\DeclareUnicodeCharacter{1E46}{\d{N}} % N with dot below
+\DeclareUnicodeCharacter{1E47}{\d{n}} % n with dot below
+\DeclareUnicodeCharacter{1E6C}{\d{T}} % T with dot below
+\DeclareUnicodeCharacter{1E6D}{\d{t}} % t with dot below
+
+% Dots at the end of a sentence (Texinfo @enddots)
+\newcommand{\closingdots}{\dots.}
+
+\usepackage[unicode,hidelinks]{hyperref}
+
+\pagestyle{headings}
+% Running heads in ordinary letters instead of capitals, so long titles fit
+\makeatletter
+\renewcommand{\chaptermark}[1]{\markboth{\if@mainmatter\chaptername\ \thechapter. \fi #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection. #1}}
+\makeatother
+\raggedbottom
+\widowpenalty=1000
+\clubpenalty=1000
+\emergencystretch=2em
+
+\title{Cetasikas}
+\author{Nina van Gorkom}
+\date{Zolag 2014\\[1ex] Second Edition}
+
+\begin{document}
+\frontmatter
+\maketitle
+
+\thispagestyle{empty}
+\noindent Second edition published in 2014 by\\
+Zolag\\
+32 Woodnook Road\\
+Streatham\\
+London\\
+SW16 6TZ\\
+www.zolag.co.uk
+
+\bigskip
+\noindent ISBN 978-1897633-30-4\\
+\copyright{} Nina van Gorkom
+
+\bigskip
+\noindent This work is licensed under the:\\
+Creative Commons Attribution-NoDerivs 3.0 Unported License.\\
+To view a copy of this license, visit:\\
+http://creativecommons.org/licenses/by-nd/3.0/\\
+or send a letter to:\\
+Creative Commons,\\
+171 Second Street,\\
+Suite 300,\\
+San Francisco,\\
+California,\\
+94105, USA.
+
+\bigskip
+\noindent British Library Cataloguing in Publication Data\\
+A CIP record for this book is available from the British Library\\
+Printed in the UK and USA by Lightningsource.
+
+\tableofcontents
+
+\include{00_preface}
+
+\mainmatter
+\include{01_introduction}
+
+\part{The Universals}
+\include{02_contact}
+\include{03_feeling}
+\include{04_perception}
+\include{05_volition}
+\include{06_volition_in_the_cycle_of_birth_and_death}
+\include{07_concentration}
+\include{08_vitality_and_attention}
+
+\part{The Particulars}
+\include{09_applied_thinking_and_sustained_thinking}
+\include{10_determination_and_energy}
+\include{11_right_effort_of_the_eightfold_path}
+\include{12_enthusiasm}
+\include{13_zeal}
+
+\part{Akusala Cetasikas}
+\include{14_introduction_to_akusala_cittas}
+\include{15_ignorance_shamelessness_recklessness_and_restlessness}
+\include{16_attachment}
+\include{17_wrong_view}
+\include{18_conceit}
+\include{19_aversion}
+\include{20_envy_stinginess_regret}
+\include{21_sloth_torpor_and_doubt}
+\include{22_different_groups_of_defilements_part_i}
+\include{23_different_groups_of_defilements_part_ii}
+\include{24_different_groups_of_defilements_part_iii}
+
+\part{Beautiful Cetasikas}
+\include{25_beautiful_cetasikas}
+\include{26_confidence}
+\include{27_mindfulness}
+\include{28_moral_shame_and_fear_of_blame}
+\include{29_non_attachment}
+\include{30_non_aversion}
+\include{31_equanimity}
+\include{32_six_pairs_of_beautiful_cetasikas}
+\include{33_the_three_abstinences}
+\include{34_compassion_and_sympathetic_joy}
+\include{35_understanding}
+\include{36_the_stages_of_insight}
+\include{37_wholesome_deeds}
+
+% Appendices and glossary
+\include{38_appendix_to_chapter_2}
+\include{39_appendix_to_chapter_5}
+\include{40_appendix_to_chapter_8}
+\include{41_appendix_to_chapter_9}
+\include{42_appendix_to_chapter_11}
+\include{43_appendix_to_chapter_12}
+\include{44_appendix_to_chapter_20}
+\include{45_appendix_to_chapter_31}
+\include{46_appendix_to_chapter_34}
+\include{47_glossary}
+
+\backmatter
+\include{48_books}
+
+\end{document}
