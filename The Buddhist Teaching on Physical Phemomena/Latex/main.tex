@@ -4,6 +4,24 @@
 \documentclass{book} 
 
 \usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+% Pali letters that LaTeX does not define by itself
+\DeclareUnicodeCharacter{1E0C}{\d{D}} % D with dot below
+\DeclareUnicodeCharacter{1E0D}{\d{d}} % d with dot below
+\DeclareUnicodeCharacter{1E36}{\d{L}} % L with dot below
+\DeclareUnicodeCharacter{1E37}{\d{l}} % l with dot below
+\DeclareUnicodeCharacter{1E40}{\.{M}} % M with dot above
+\DeclareUnicodeCharacter{1E41}{\.{m}} % m with dot above
+\DeclareUnicodeCharacter{1E42}{\d{M}} % M with dot below
+\DeclareUnicodeCharacter{1E43}{\d{m}} % m with dot below
+\DeclareUnicodeCharacter{1E44}{\.{N}} % N with dot above
+\DeclareUnicodeCharacter{1E45}{\.{n}} % n with dot above
+\DeclareUnicodeCharacter{1E46}{\d{N}} % N with dot below
+\DeclareUnicodeCharacter{1E47}{\d{n}} % n with dot below
+\DeclareUnicodeCharacter{1E6C}{\d{T}} % T with dot below
+\DeclareUnicodeCharacter{1E6D}{\d{t}} % t with dot below
+
 
 \usepackage[sc]{mathpazo}
 \linespread{1.05}
