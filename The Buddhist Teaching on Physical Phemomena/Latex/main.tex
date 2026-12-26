@@ -1,0 +1,60 @@
+% The Buddhist Teaching on Physical Phenomena, by Nina van Gorkom
+% Main file: compile this one with pdfLaTeX (run it twice for the contents).
+% Each chapter is in its own file, included below.
+\documentclass{book} 
+
+\usepackage[T1]{fontenc}
+
+\usepackage[sc]{mathpazo}
+\linespread{1.05}
+\usepackage[centering,paperwidth=6in,paperheight=9in]{geometry}
+\raggedbottom
+\widowpenalty=1000
+\clubpenalty=1000
+
+\title{The Buddhist Teaching\\on\\Physical Phenomena}
+\author{Nina van Gorkom}
+\date{2008}
+\begin{document}
+\maketitle
+\vspace*{10pt}
+\noindent First edition published in 2008 by\\
+Zolag\\
+32 Woodnook Road\\
+Streatham\\
+London\\
+SW16 6TZ\\
+www.zolag.co.uk\\
+\vspace{10pt}
+
+\noindent ISBN 978-1-897633-25-0\\ 
+Copyright Nina van Gorkom\\
+All rights reserved\\
+British Library Cataloguing in Publication Data\\
+A CIP record for this book is available from the British Library\\
+Printed in the UK and USA by
+Lightningsource.
+\frontmatter
+\tableofcontents
+
+\include{00a_preface}
+\include{00b_introduction}
+
+\mainmatter
+\include{01_the_four_great_elements}
+\include{02_the_eight_inseparables}
+\include{03_the_sense_organs}
+\include{04_sense_objects}
+\include{05_subtle_rupas_and_kamma}
+\include{06_intimation}
+\include{07_rupas_from_different_factors}
+\include{08_characteristics_of_all_rupas}
+\include{09_groups_of_rupas}
+\include{10_conclusion}
+
+\backmatter
+% The glossary and books list run on without a page break, so they use \input
+\input{11_glossary}
+\input{12_books}
+
+\end{document}
