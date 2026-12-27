@@ -1,0 +1,95 @@
+% Introduction to the Buddhist Scriptures, by Nina van Gorkom
+% Main file: compile this one with pdfLaTeX (run it twice for the contents).
+% Each chapter is in its own file, included below.
+\documentclass[10pt]{book}
+\linespread{1.05}
+\usepackage[centering,paperwidth=7in,paperheight=9.25in,textwidth=5in,textheight=7.3in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+
+% Pali letters that LaTeX does not define by itself
+\DeclareUnicodeCharacter{1E0C}{\d{D}} % D with dot below
+\DeclareUnicodeCharacter{1E0D}{\d{d}} % d with dot below
+\DeclareUnicodeCharacter{1E36}{\d{L}} % L with dot below
+\DeclareUnicodeCharacter{1E37}{\d{l}} % l with dot below
+\DeclareUnicodeCharacter{1E40}{\.{M}} % M with dot above
+\DeclareUnicodeCharacter{1E41}{\.{m}} % m with dot above
+\DeclareUnicodeCharacter{1E42}{\d{M}} % M with dot below
+\DeclareUnicodeCharacter{1E43}{\d{m}} % m with dot below
+\DeclareUnicodeCharacter{1E44}{\.{N}} % N with dot above
+\DeclareUnicodeCharacter{1E45}{\.{n}} % n with dot above
+\DeclareUnicodeCharacter{1E46}{\d{N}} % N with dot below
+\DeclareUnicodeCharacter{1E47}{\d{n}} % n with dot below
+\DeclareUnicodeCharacter{1E6C}{\d{T}} % T with dot below
+\DeclareUnicodeCharacter{1E6D}{\d{t}} % t with dot below
+
+% Dots at the end of a sentence (Texinfo @enddots)
+\newcommand{\closingdots}{\dots.}
+
+\usepackage[unicode,hidelinks]{hyperref}
+
+\pagestyle{headings}
+% Running heads in ordinary letters instead of capitals, so long titles fit
+\makeatletter
+\renewcommand{\chaptermark}[1]{\markboth{\if@mainmatter\chaptername\ \thechapter. \fi #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\if@mainmatter\thesection. \fi #1}}
+\makeatother
+\raggedbottom
+\widowpenalty=1000
+\clubpenalty=1000
+\emergencystretch=2em
+
+\title{Introduction to the Buddhist Scriptures}
+\author{Nina van Gorkom}
+\date{2019}
+
+\begin{document}
+\frontmatter
+\maketitle
+
+\thispagestyle{empty}
+\noindent Published in 2019 by:\\
+Zolag\\
+32 Woodnook Road\\
+Streatham\\
+London\\
+SW16 6TZ\\
+www.zolag.co.uk
+
+\bigskip
+\noindent ISBN 9781897633359\\
+Copyright Nina van Gorkom
+
+\bigskip
+\noindent This work is licensed under the:\\
+Creative Commons Attribution-NoDerivs 3.0 Unported License.\\
+To view a copy of this license, visit:\\
+http://creativecommons.org/licenses/by-nd/3.0/
+
+\bigskip
+\noindent British Library Cataloguing in Publication Data\\
+A CIP record for this book is available from the British Library\\
+Printed in the UK and USA by Lightningsource.
+
+\tableofcontents
+
+\include{00_preface}
+
+\mainmatter
+\include{01_abhidhamma_in_the_scriptures}
+\include{02_the_long_road}
+\include{03_wrong_view_and_right_view}
+\include{04_the_daily_life_of_the_monk}
+\include{05_the_duties_of_the_lay_follower}
+\include{06_the_four_applications_of_mindfulness}
+
+% Appendix and books: no chapter or section numbers
+\backmatter
+\setcounter{secnumdepth}{-1}
+\include{07_appendix_scriptures_and_commentaries}
+\include{08_books}
+
+\end{document}
