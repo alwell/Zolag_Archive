@@ -1,0 +1,104 @@
+%%% TEMPLATE FOR INDIVIDUAL CHAPTERS 
+\section*{104} 
+\subsection*{The End of Saṃsāra}
+\addcontentsline{toc}{section}{104 The End of Saṃsāra}
+
+% Sarah's text. No formatting required
+
+% Quoted dialogue:
+\smallskip
+
+\begin{quote}
+\textit{Ajahn Sujin:} [... speaks ...]
+\textit{[Other speaker]:} [... speaks...]
+\textit{AS:} ... etc
+\end{quote}
+
+% Sarah's text resumes
+
+% Quote from texts
+\begin{quote}
+\small
+\textit{\textbf{ ... passage ...:}}
+\end{quote}
+
+% Verse from texts
+\begin{verse} 
+\small\textit{`\textbf{Line 1\\
+Line 2\\
+Final line}.}\\
+\end{verse}
+
+% Citation for quote from texts
+\begin{quote}
+\noindent {\small \textit{ .. Citation ...}}
+\end{quote}
+
+******************************************
+
+\addcontentsline{toc}{section}{Zoom jottings X}
+
+\addcontentsline{toc}{subsection}{XX}
+
+\begin{verse}
+\end{verse}
+
+\begin{quote}\begin{small}
+\textit{xxxxxxx}
+\end{small}\\
+\end{quote}
+Ragged right for:
+
+\begin{quotation}
+\end{quotation}
+
+\begin{quote}
+\end{quote}
+
+Begin quote:
+“ "; `
+\begingroup
+\raggedright 
+
+In LaTeX, you can create a hanging indent using the "hangparas" package. After including the package in your LaTeX document, you can use the "\hangpara" command to specify the indentation size and apply the hanging indent to the desired paragraphs.
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Manually creating hanging paragraphs
+
+The hanging package provides a hangparas environment that can do what you want. Notice I've removed the trailing \\ from your code. \\ should not be used to create new paragraphs.
+
+\documentclass{article}
+\usepackage{hanging}
+\begin{document}
+\begin{hangparas}{.25in}{1}
+Draine, B. T., 2003, ARA\&A, 41, 241
+
+Dufour, R. J. 1984, in IAU Symp. 108, Structure and Evolution of the Magellanic Clouds, ed. S. van den Bergh \& K. S. de Boer (Dordrecht: Reidel), 353
+
+Fitzpatrick, E. L., 1986, AJ, 92 , 1068
+
+Fitzpatrick, E. L., 1999, PASP, 111, 63
+\end{hangparas}
+\end{document}
+
+output of code
+
+https://tex.stackexchange.com/questions/288205/hanging-indent-for-bibliography-items
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+% Glossary pages
+\newpage
+\thispagestyle{empty}
+% Content of page 100
+\clearpage
+\thispagestyle{empty}
+% Content of page 101
+
+% Repeat for pages 102-104
+
+% Further Study page
+\newpage
+\thispagestyle{empty}
+% Content of page 106
+
+
